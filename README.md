@@ -48,6 +48,7 @@ Rather than a personal dotfiles dump or a massive utility suite, **`bashful-chao
 | Script | Description |
 | :--- | :--- |
 | [`humanboot.sh`](scripts/humanboot.sh) | Simulates a realistic (and slightly dramatic) Linux-style boot sequence—for a human being. |
+| [`dvd.sh`](scripts/dvd.sh) | Bounces a colored "DVD" box around the terminal like the old DVD player screensaver. |
 
 ---
 
