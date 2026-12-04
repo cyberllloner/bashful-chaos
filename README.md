@@ -28,7 +28,7 @@
 
 <br />
 
-## 💡 Why `bashful-chaos`?
+## 💡 Why Bashful Chaos?
 
 The name is a play on two halves of the command line spirit:
 
