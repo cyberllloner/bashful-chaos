@@ -79,7 +79,8 @@ Want to add your own creation to the chaos? **You do not need complex logic or h
 - **Safe and friendly:** Harmless fun only, never destructive or sneaky.
 - **Properly credited:** Submit your own work, or clearly credit the original creator if adapted under a compatible license.
 
-👉 **Ready to submit a Pull Request?** Follow the instructions, header template, and checklist in **[CONTRIBUTING.md](CONTRIBUTING.md)**.
+### 👉 **Ready to submit a Pull Request?**
+Follow the instructions, header template, and checklist in **[CONTRIBUTING.md](CONTRIBUTING.md)**.
 
 ---
 
