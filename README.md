@@ -4,7 +4,7 @@
 
 # 🐚 `bashful-chaos`
 
-### *Tiny, playful Bash scripts—community-crafted and delightfully unpredictable.*
+### *Fun little Bash scripts for curious command-line explorers.*
 
 <p>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-1f6feb?style=for-the-badge&logo=gnu&logoColor=white" alt="License: GPL v3" /></a>
