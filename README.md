@@ -28,8 +28,6 @@
 
 ## 💡 Why `bashful-chaos`?
 
-> *"Big personality, tiny footprint."*
-
 The name is a play on two halves of the command-line spirit:
 
 | Word | What It Means Here |
