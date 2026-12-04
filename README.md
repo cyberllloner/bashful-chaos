@@ -2,9 +2,11 @@
 
 <br />
 
-# 🐚 `bashful-chaos`
+# 🐚 Bashful Chaos
 
-### *Fun little Bash scripts for curious command-line explorers.*
+### Fun little Bash scripts for curious command line explorers.
+
+### Made for sharing fun Bash scripts. All contributions are welcome! 🤝🏻
 
 <p>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-1f6feb?style=for-the-badge&logo=gnu&logoColor=white" alt="License: GPL v3" /></a>
@@ -20,32 +22,30 @@
   <a href="#-license">License</a>
 </p>
 
-<br />
-
 </div>
 
 ---
 
+<br />
+
 ## 💡 Why `bashful-chaos`?
 
-The name is a play on two halves of the command-line spirit:
+The name is a play on two halves of the command line spirit:
 
 | Word | What It Means Here |
 | :--- | :--- |
-| **Bashful** | A play on **Bash** and the modest, lighthearted nature of small scripts—simple, unassuming, and built purely for fun rather than serious work. |
+| **Bashful** | A play on **Bash** and the modest, lighthearted nature of small scripts: simple, unassuming, and built purely for fun rather than serious work. |
 | **Chaos** | The playful unpredictability of humorous outputs and unexpected surprises that bring a little personality to your terminal. |
-
-Rather than a personal dotfiles dump or a massive utility suite, **`bashful-chaos` is an open community playground**—a place where anyone can drop in a clever, bite-sized script and make someone else's terminal a little more entertaining.
 
 ---
 
 ## 🧪 Scripts
 
-> Every script lives in its own standalone `.sh` file inside `scripts/`—easy to inspect, safe to run, and fun to share.
+> Every script lives in its own standalone `.sh` file inside `scripts/`. It is easy to inspect, safe to run, and fun to share.
 
 | Script | Description |
 | :--- | :--- |
-| [`humanboot.sh`](scripts/humanboot.sh) | Simulates a realistic (and slightly dramatic) Linux-style boot sequence—for a human being. |
+| [`humanboot.sh`](scripts/humanboot.sh) | Simulates a realistic (and slightly dramatic) Linux style boot sequence for a human being. |
 | [`dvd.sh`](scripts/dvd.sh) | Bounces a colored "DVD" box around the terminal like the old DVD player screensaver. |
 
 ---
@@ -66,23 +66,23 @@ chmod +x humanboot.sh
 ./humanboot.sh
 ```
 
-> **💡 Tip:** You can also run any script directly without changing permissions using `bash humanboot.sh`—and always peek inside a script (`cat humanboot.sh`) before running it.
+> **💡 Tip:** You can also run any script directly without changing permissions by using `bash humanboot.sh`, and always peek inside a script (`cat humanboot.sh`) before running it.
 
 ---
 
 ## 🤝 Contributing
 
-Want to add your own creation to the chaos? **You don't need complex logic or hundreds of lines of code.** Whether your script is **5 lines or 50 lines**, if it is unique, creative, and fun, it belongs here.
+Want to add your own creation to the chaos? **You do not need complex logic or hundreds of lines of code.** Whether your script is 5 lines or 50 lines, if it is unique, creative, and fun, it belongs here.
 
 - **Creativity over complexity:** Fresh, imaginative ideas always win over dense shell tricks.
-- **Small & standalone:** One `.sh` file per contribution inside `scripts/`.
-- **Safe & friendly:** Harmless fun only—never destructive or sneaky.
+- **Small and standalone:** One `.sh` file per contribution inside `scripts/`.
+- **Safe and friendly:** Harmless fun only, never destructive or sneaky.
 - **Properly credited:** Submit your own work, or clearly credit the original creator if adapted under a compatible license.
 
-👉 **Ready to submit a Pull Request?** Follow the step-by-step instructions, header template, and checklist in **[CONTRIBUTING.md](CONTRIBUTING.md)**.
+👉 **Ready to submit a Pull Request?** Follow the instructions, header template, and checklist in **[CONTRIBUTING.md](CONTRIBUTING.md)**.
 
 ---
 
 ## 📜 License
 
-Released under the **[GNU General Public License v3.0](LICENSE)** — free to use, remix, and share.
+Released under the **[GNU General Public License v3.0](LICENSE)**, free to use, remix, and share.
