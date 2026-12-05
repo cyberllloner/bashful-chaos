@@ -56,7 +56,7 @@ New to Bash scripts? Open your terminal and run your first script in seconds:
 
 ```bash
 # 1. Clone the repository and enter the scripts folder
-git clone https://github.com/<your-username>/bashful-chaos.git
+git clone https://github.com/bashful-chaos.git
 cd bashful-chaos/scripts
 
 # 2. Make the script executable
