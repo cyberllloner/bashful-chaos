@@ -1,8 +1,10 @@
 <div align="center">
 
+  <img src="images/icon.webp" alt="Bashful Chaos Logo" width="150" />
+
 <br />
 
-# 🐚 Bashful Chaos
+# Bashful Chaos
 
 ### Fun little Bash scripts for curious command line explorers.
 
