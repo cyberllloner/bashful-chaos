@@ -50,6 +50,7 @@ The name is a play on two halves of the command line spirit:
 | [`humanboot.sh`](scripts/humanboot.sh) | Simulates a realistic (and slightly dramatic) Linux style boot sequence for a human being. |
 | [`dvd.sh`](scripts/dvd.sh) | Bounces a colored "DVD" box around the terminal like the old DVD player screensaver. |
 | [`walter-white.sh`](scripts/walter-white.sh) | Shows Walter White art and one of his lines, over and over. |
+| [`fan-mood.sh`](scripts/fan-mood.sh) | Your fan's mood swings, one RPM at a time. |
 
 ---
 
